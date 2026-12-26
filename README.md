@@ -1,3 +1,5 @@
+I didn't vibecode this. GPT sucked at Rust when I developed this.
+
 ## Overview
 
 This project is a Rust-powered Bitcoin-mock **permissioned** blockchain. It uses the same proof-of-work consensus mechanism, similar mining algorithm, and self-inspired overly-complex (both in time and space) mechanisms for longest-chain validation and UTXO generation.
