@@ -26,7 +26,7 @@ cargo run
 
 - Avoid inputting the same filename (for storing chain branches) for both node instances.
 
-## Future Plans
+## Future Plans (abandoned, don't care anymore)
 
 I plan to make this blockchain fully trustless soon by incorporating the following features:
 
